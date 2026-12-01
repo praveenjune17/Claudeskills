@@ -1,0 +1,18 @@
+# Review rules
+
+## Always check
+- Every API route verifies the caller's permissions.
+- No personal data (names, emails, phone numbers) is written to logs.
+- User-facing text is escaped before it is rendered as HTML.
+
+## Skip
+- generated/**
+- *.lock
+- dist/**
+
+## Nits
+- Report at most 5 Low-severity issues.
+
+## Gate
+- Security, Bugs, Compliance minimum: 6
+- Overall minimum: 7.0
